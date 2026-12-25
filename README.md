@@ -1,12 +1,19 @@
-# QiskitBiskitGlobal
-IBM Global Hackathon Project
+# Qiskit Biskit Global — Learning Noisy Quantum Channels
 
-Created by:
-Adarsh Hullahalli,
-Pranav Eswaran, 
-Tejas Saboo,
-Varun Nayak,
-Ayush Bhattacharya
+**IBM Global Hackathon · Quantum machine learning**
 
+A collaborative project exploring whether quantum channel behavior under noise can be predicted from simulated process tomography. The team generated Pauli transfer matrices under randomized noise parameters and compared a weighted function with a nonlinear neural network, evaluating predictions using fidelity.
 
-We create a data set of Pauli Transfer Matrices by performing qauntum process tomography on randomized matrices under varying noise parameters. We then attempt to predict the noisy transfer matrix of a given channel and noise parameters using a weighted function as well as a non-linear neural network. Results are evaluated using fidelity.
+## Explore
+
+- [QiskitBiskitGlobalV1.ipynb](QiskitBiskitGlobalV1.ipynb) — primary experiment notebook
+- [quantumml.ipynb](quantumml.ipynb) — related quantum ML experiments
+- [Hack Global.pdf](Hack%20Global.pdf) — original project material
+
+Historical notebooks and results are preserved; modern Qiskit compatibility and numerical reproduction have not been verified.
+
+## Team
+
+Adarsh Hullahalli · Pranav Eswaran · Tejas Saboo · Varun Nayak · Ayush Bhattacharya
+
+**Original repository:** [bayush11/QiskitBiskitGlobal](https://github.com/bayush11/QiskitBiskitGlobal).
